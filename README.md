@@ -1,6 +1,11 @@
 ## 华为MateBook D2018款黑苹果EFI
 
 
+### 2026.12.18
+##### 更新为当前可用的 OpenCore EFI，适配 macOS Ventura 13.7.8（Build 22H730）
+##### 无线/蓝牙驱动切换为博通（Broadcom）方案，kext 更新至 Lilu 1.6.8、VirtualSMC 1.3.3、AppleALC 1.9.1、WhateverGreen 1.6.7 等
+##### 注意：当前 EFI 不再包含原装 Intel 无线网卡的 AirportItlwm/IntelBluetoothFirmware；仍使用原装 Intel 网卡时请使用旧版 EFI 或自行替换驱动
+
 ### 2021.10.27
 ##### 支持OTA 11.6.1 -> 12.0.1
 ##### openCore 升级到0.7.4 release
@@ -40,7 +45,7 @@
 | 硬盘     | LITEON CV8-8E256 SATA          |
 | 显卡     | Intel UHD Graphics 620 2048 MB |
 | 声卡     | Realtek ALC256                 |
-| 无线网卡 | Intel Wireless 8265 / 8275     |
+| 无线网卡 | Broadcom 博通无线/蓝牙网卡（当前 EFI；旧版 EFI 为 Intel Wireless 8265 / 8275） |
 
 
 
